@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: default
 title: "Docker! Docker! Docker! Solving the 'It worked on my laptop' problem."
 date: 2026-11-28
 ---
